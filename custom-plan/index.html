@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Gym Plan — $49, in 24 hours | Redemption Fitness</title>
+<meta name="description" content="A 4-week gym plan built around your goal, schedule, gym and injuries, plus food targets. $49 one time, in your inbox within 24 hours.">
+<style>
+:root{
+  --bg:#0B0C0F; --bg2:#101218; --card:#16181D; --card2:#1B1E25;
+  --line:rgba(201,162,75,.22); --hair:#23262E;
+  --text:#ECE9E1; --muted:#A7A395; --soft:#C9C5B8;
+  --gold:#C9A24B; --gold-2:#E7CE88; --on-gold:#0B0C0F;
+  --glow:rgba(201,162,75,.16);
+  --shadow:0 24px 60px -28px rgba(0,0,0,.75);
+}
+html[data-theme="light"]{
+  --bg:#F6F3EC; --bg2:#FFFFFF; --card:#FFFFFF; --card2:#F2ECDE;
+  --line:rgba(150,110,40,.30); --hair:#E6DFCF;
+  --text:#191813; --muted:#6C6759; --soft:#3A372E;
+  --gold:#9A7B2E; --gold-2:#B68F3D; --on-gold:#FFFFFF;
+  --glow:rgba(180,140,60,.16);
+  --shadow:0 24px 60px -30px rgba(60,45,15,.30);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.display,.eyebrow,.btn,.pill,.stat-n{font-family:'RFDisplay',ui-sans-serif,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.muted{color:var(--muted)}
+.gold{color:var(--gold)}
+section{position:relative}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;
+  font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px;
+  padding:15px 26px;border-radius:10px;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease, box-shadow .25s ease, background .2s, color .2s;}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn-gold{background:linear-gradient(180deg,var(--gold-2),var(--gold));color:var(--on-gold);
+  box-shadow:0 10px 26px -10px var(--glow),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px var(--glow)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn-sm{padding:10px 16px;font-size:12px;border-radius:8px}
+.btn-lg{padding:18px 34px;font-size:16px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(140%) blur(10px);
+  background:var(--bg);background:color-mix(in srgb,var(--bg) 84%,transparent);border-bottom:1px solid var(--hair)}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--gold);color:var(--on-gold);
+  padding:10px 14px;border-radius:8px;font-weight:700;text-transform:uppercase;font-size:13px}
+.skip:focus{left:12px;top:10px}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700}
+.brand .mark{width:34px;height:34px;border:1.5px solid var(--gold);border-radius:8px;
+  display:grid;place-items:center;color:var(--gold);font-family:'RFDisplay';font-size:15px;letter-spacing:-1px}
+.brand .bt{font-family:'RFDisplay';letter-spacing:.16em;font-size:13px;text-transform:uppercase}
+.brand .bt small{display:block;font-size:8.5px;letter-spacing:.34em;color:var(--muted);font-weight:700}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.toggle{width:40px;height:40px;border-radius:9px;border:1px solid var(--line);background:transparent;
+  color:var(--text);cursor:pointer;display:grid;place-items:center}
+.toggle:hover{color:var(--gold);border-color:var(--gold)}
+.toggle svg{width:18px;height:18px}
+.toggle .ico-sun{display:none}
+html[data-theme="light"] .toggle .ico-sun{display:block}
+html[data-theme="light"] .toggle .ico-moon{display:none}
+.nav-buy{display:none}
+@media(min-width:680px){.nav-buy{display:inline-flex}}
+
+/* hero (centered, no art) */
+.hero{padding:64px 0 46px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(900px 460px at 50% -8%,var(--glow),transparent 60%)}
+.hero-art{position:relative;margin-top:26px}
+.hero-art img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 60px rgba(0,0,0,.45)}
+.hero-c{max-width:46em;margin:0 auto;text-align:center;position:relative}
+.hero h1{font-size:clamp(40px,7.5vw,72px);line-height:.96;letter-spacing:-.02em;text-transform:uppercase;margin:14px 0 0}
+.hero h1 .b{color:var(--gold)}
+.hero .sub{font-size:clamp(16px,2.4vw,19px);color:var(--soft);margin:20px auto 0;max-width:32em}
+.price-row{display:flex;align-items:center;justify-content:center;gap:16px;margin:26px 0 6px;flex-wrap:wrap}
+.price{font-family:'RFDisplay';font-size:38px;color:var(--text);line-height:1}
+.price-note{font-size:13px;color:var(--muted);max-width:18em;line-height:1.4;text-align:left}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px;justify-content:center}
+.assure{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:13px;color:var(--muted);justify-content:center}
+.assure span{display:inline-flex;align-items:center;gap:7px}
+.assure svg{width:15px;height:15px;color:var(--gold)}
+
+/* trust strip */
+.trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:26px 0}
+.pill{border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:12px;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:700;background:var(--card)}
+.pill b{color:var(--gold)}
+
+/* section heading */
+.sec{padding:58px 0}
+.sec-head{max-width:42em}
+.sec-head h2{font-size:clamp(26px,4.4vw,42px);line-height:1.04;text-transform:uppercase;letter-spacing:-.01em;margin:10px 0 0}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:17px}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr;gap:24px;align-items:start;margin-top:8px}
+@media(min-width:860px){.story-grid{grid-template-columns:1.3fr .7fr;gap:40px}}
+.story p{color:var(--soft);margin-top:14px}
+.pullquote{border-left:3px solid var(--gold);padding:6px 0 6px 20px;margin-top:8px;
+  font-size:20px;line-height:1.45;color:var(--text);font-style:italic}
+.signature{font-family:'RFDisplay';font-style:normal;font-size:15px;letter-spacing:.04em;margin-top:18px}
+.signature small{display:block;color:var(--muted);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+
+/* step cards */
+.cards{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.cards{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:22px;
+  transition:transform .2s, border-color .2s, box-shadow .25s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;
+  background:linear-gradient(90deg,var(--gold),transparent)}
+.card:hover{transform:translateY(-4px);border-color:var(--line);box-shadow:var(--shadow)}
+.card .ico{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;
+  background:var(--card2);border:1px solid var(--line);color:var(--gold);margin-bottom:14px}
+.card .ico svg{width:22px;height:22px}
+.card h3{font-size:17px;text-transform:uppercase;letter-spacing:.04em}
+.card p{color:var(--muted);font-size:15px;margin-top:8px;line-height:1.55}
+.stepn{position:absolute;top:16px;right:18px;font-family:'RFDisplay';font-size:34px;line-height:1;
+  color:var(--gold);opacity:.28}
+
+/* pillars band */
+.pillars{background:var(--bg2);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.pillar-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+@media(min-width:840px){.pillar-grid{grid-template-columns:repeat(4,1fr)}}
+.pillar{text-align:center;padding:24px 14px;border:1px solid var(--hair);border-radius:14px;background:var(--card)}
+.pillar .pn{width:48px;height:48px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;
+  border:1.5px solid var(--gold);color:var(--gold)}
+.pillar .pn svg{width:24px;height:24px}
+.pillar h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.pillar p{font-size:12.5px;color:var(--muted);margin-top:5px}
+.tagline-c{text-align:center;margin-top:26px;font-family:'RFDisplay';letter-spacing:.34em;
+  text-transform:uppercase;font-size:13px;color:var(--gold)}
+
+/* who for */
+.forlist{display:grid;grid-template-columns:1fr;gap:12px;margin-top:24px}
+@media(min-width:760px){.forlist{grid-template-columns:1fr 1fr}}
+.fitem{display:flex;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--hair);
+  border-radius:12px;padding:16px 18px}
+.fitem .chk{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--card2);
+  border:1px solid var(--line);color:var(--gold);display:grid;place-items:center}
+.fitem .chk svg{width:14px;height:14px}
+.fitem p{font-size:15px;color:var(--soft)}
+.fitem b{color:var(--text)}
+
+/* value / cta band */
+.band{background:var(--card2);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--gold) 10%,var(--bg2)),var(--bg2));
+  border:1px solid var(--line);border-radius:20px;padding:40px 26px;text-align:center;margin:8px 0}
+.band h2{font-size:clamp(24px,4vw,38px);text-transform:uppercase;line-height:1.05}
+.band p{color:var(--soft);max-width:34em;margin:14px auto 0}
+.band .cta-row{justify-content:center}
+.bigprice{font-family:'RFDisplay';font-size:30px;margin-top:6px}
+
+/* FAQ */
+.faq{display:grid;gap:12px;margin-top:26px;max-width:48em}
+details{background:var(--card);border:1px solid var(--hair);border-radius:12px;overflow:hidden}
+details[open]{border-color:var(--line)}
+summary{cursor:pointer;padding:18px 20px;font-family:'RFDisplay';font-size:16px;
+  letter-spacing:.02em;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary .plus{color:var(--gold);font-size:22px;transition:transform .2s;flex:0 0 auto}
+details[open] summary .plus{transform:rotate(45deg)}
+details .ans{padding:0 20px 18px;color:var(--muted);font-size:15px;line-height:1.6}
+
+/* footer */
+footer{border-top:1px solid var(--hair);padding:40px 0 56px;margin-top:20px}
+.foot-grid{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+  border:1px solid var(--hair);border-radius:8px;padding:8px 12px;font-weight:700}
+.socials a:hover{color:var(--gold);border-color:var(--gold)}
+.legal{font-size:12px;color:var(--muted);margin-top:20px;line-height:1.6;max-width:60em}
+
+/* entrance animation */
+@keyframes fadeup{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.anim{animation:fadeup .7s both}
+.d1{animation-delay:.06s}.d2{animation-delay:.12s}.d3{animation-delay:.18s}.d4{animation-delay:.24s}
+@media(prefers-reduced-motion:reduce){.anim{animation:none}html{scroll-behavior:auto}.btn:hover,.card:hover{transform:none}}
+
+/* two doors (2026-09-17) */
+.doors{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
+@media(min-width:900px){.doors{grid-template-columns:1fr 1fr}}
+.door{background:var(--card);border:1px solid var(--hair);border-radius:18px;padding:28px 24px;
+  display:flex;flex-direction:column;position:relative;overflow:hidden}
+.door:before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;
+  background:linear-gradient(90deg,var(--gold),transparent)}
+.door .where{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.door h3{font-size:clamp(22px,3.4vw,30px);text-transform:uppercase;letter-spacing:-.01em;margin-top:8px}
+.door .dp{font-family:'RFDisplay';font-size:42px;line-height:1;margin:14px 0 2px}
+.door .dp small{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--muted);letter-spacing:.04em}
+.door .cap{font-size:13px;color:var(--muted);margin-top:8px}
+.door ul{list-style:none;margin:20px 0 0;display:grid;gap:11px}
+.door li{display:flex;gap:11px;align-items:flex-start;font-size:15px;color:var(--soft);line-height:1.5}
+.door li svg{width:15px;height:15px;flex:0 0 auto;margin-top:4px;color:var(--gold)}
+.door li.no{color:var(--muted)}
+.door li.no svg{color:var(--muted)}
+.door .spacer{flex:1}
+.door .btn{margin-top:24px;width:100%}
+.door-note{text-align:center;color:var(--muted);font-size:15px;margin-top:24px;max-width:38em;
+  margin-left:auto;margin-right:auto}
+.door-note b{color:var(--text)}
+</style>
+</head>
+<body>
+<header class="nav">
+ <div class="wrap nav-in">
+   <div class="brand">
+     <span class="mark">RF</span>
+     <span class="bt">Redemption<small>Fitness</small></span>
+   </div>
+   <div class="nav-actions">
+     <button class="toggle" id="themeBtn" type="button" aria-label="Toggle light and dark mode" aria-pressed="false">
+       <svg class="ico-moon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+       <svg class="ico-sun" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"></path></svg>
+     </button>
+     <a class="btn btn-gold btn-sm nav-buy" href="https://buy.stripe.com/7sY28rePq2HQcoNgce1B600" rel="noopener noreferrer">Get My Plan</a>
+   </div>
+ </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+ <div class="wrap">
+   <div class="hero-c anim">
+     <span class="eyebrow">Custom Gym Plan · $49 One Time</span>
+     <h1>A plan built for you. <span class="b">In 24 hours.</span></h1>
+     <p class="sub">Tell me your goal, your schedule and what your gym has. I build your plan around it and it lands in your inbox within 24 hours.</p>
+     <div class="price-row">
+       <div class="price">$49<span class="muted" style="font-size:16px"> one time</span></div>
+       <div class="price-note">No subscription. One round of changes included.</div>
+     </div>
+     <div class="cta-row">
+       <a class="btn btn-gold btn-lg" href="https://buy.stripe.com/7sY28rePq2HQcoNgce1B600" rel="noopener noreferrer">Get My Plan — $49</a>
+     </div>
+     <div class="assure">
+       <span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Six quick questions at checkout</span>
+       <span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> In your inbox within 24 hours</span>
+       <span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Built by me, not an app</span>
+     </div>
+   </div>
+   <div class="hero-art anim d2">
+     <img src="https://public-files.gumroad.com/dm5dcairxdiss1s16c659tp0bsqh" alt="Redemption Fitness — 178 lbs to 240 lbs." style="display:block;width:100%;max-width:840px;height:auto;margin:26px auto 4px;border-radius:14px">
+   </div>
+ </div>
+</section>
+
+<div class="wrap"><div class="trust">
+  <span class="pill"><b>$49</b> One Time</span>
+  <span class="pill"><b>4-Week</b> Plan</span>
+  <span class="pill">Food <b>Targets</b></span>
+  <span class="pill">In <b>24 Hours</b></span>
+  <span class="pill">Built By <b>Me</b></span>
+</div></div>
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- WHAT YOU GET -->
+<section class="sec" id="gets">
+ <div class="wrap">
+   <div class="sec-head anim">
+     <span class="eyebrow">What You Get</span>
+     <h2>Your plan, not a template.</h2>
+   </div>
+   <div class="forlist">
+     <div class="fitem anim">
+<span class="chk"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>A 4-week gym plan.</b> Built around your goal, your schedule, your gym and any injuries.</p>
+</div>
+     <div class="fitem anim">
+<span class="chk"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>Your food targets.</b> Calories, protein, and a few example meals so you know what a day looks like.</p>
+</div>
+     <div class="fitem anim">
+<span class="chk"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>In your inbox within 24 hours.</b> Sent to the email you use at checkout.</p>
+</div>
+     <div class="fitem anim">
+<span class="chk"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><p><b>One round of changes.</b> Something doesn't fit? Reply to the plan email and I fix it.</p>
+</div>
+   </div>
+ </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec pillars" id="how">
+ <div class="wrap">
+   <div class="sec-head anim" style="text-align:center;margin:0 auto">
+     <span class="eyebrow">How It Works</span>
+     <h2>Pay, answer, train.</h2>
+   </div>
+   <div class="cards">
+     <div class="card anim d1">
+<span class="stepn">1</span><h3>Pay And Answer</h3>
+<p>Checkout asks about your goal, your schedule, your gym and any injuries. Takes two minutes.</p>
+</div>
+     <div class="card anim d2">
+<span class="stepn">2</span><h3>I Build It</h3>
+<p>Your plan gets built from your answers, and I look over every one before it goes out.</p>
+</div>
+     <div class="card anim d3">
+<span class="stepn">3</span><h3>You Start</h3>
+<p>It lands in your inbox within 24 hours. Open it and go train.</p>
+</div>
+   </div>
+ </div>
+</section>
+
+<!-- STORY -->
+<section class="sec">
+ <div class="wrap">
+   <div class="sec-head anim">
+     <span class="eyebrow">Who's Building Your Plan</span>
+     <h2>I went from 178 pounds and nothing to 240 and a whole new life.</h2>
+   </div>
+   <div class="story-grid">
+     <div class="story anim">
+       <p>Addiction took everything I had, including over two years of my life in a prison cell. I moved to Florida with a few months clean, no plan and nobody. The gym is where I rebuilt: my body first, then everything around it.</p>
+       <p>Every plan I send is built the way I built mine: around the life you actually have.</p>
+       <div class="signature">— Joseph Elia IV<small>Founder, Redemption Fitness</small></div>
+     </div>
+     <div class="anim d2">
+       <div class="pullquote">"The gym doesn't care where you came from. It only responds to what you do right now."</div>
+     </div>
+   </div>
+ </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="sec"><div class="wrap">
+  <div class="band anim">
+    <span class="eyebrow">Start this week</span>
+    <h2>Stop guessing in the gym.</h2>
+    <p>Answer six questions tonight. Have your plan tomorrow.</p>
+    <div class="bigprice">$49 one time<span class="muted" style="font-size:14px;font-family:ui-sans-serif;display:block;margin-top:8px">no subscription · one round of changes included</span></div>
+    <div class="cta-row" style="margin-top:18px">
+      <a class="btn btn-gold btn-lg" href="https://buy.stripe.com/7sY28rePq2HQcoNgce1B600" rel="noopener noreferrer">Get My Plan — $49</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="sec"><div class="wrap">
+  <div class="sec-head anim">
+<span class="eyebrow">Before You Buy</span><h2>Questions, answered.</h2>
+</div>
+  <div class="faq">
+    <details><summary>What will you ask me?<span class="plus">+</span></summary><div class="ans">Your main goal, how many days a week you can train and for how long, what your gym has, any injuries or moves that hurt, how long you've been lifting, and your height, weight, age and a normal day of eating.</div></details>
+    <details><summary>Do I need a full gym?<span class="plus">+</span></summary><div class="ans">No. Tell me what you've got, dumbbells only or machines only, and the plan is built for that.</div></details>
+    <details><summary>Is this a subscription?<span class="plus">+</span></summary><div class="ans">No. You pay $49 once and the plan is yours.</div></details>
+    <details><summary>What if something doesn't fit?<span class="plus">+</span></summary><div class="ans">You get one round of changes. Reply to the plan email and tell me what to fix.</div></details>
+    <details><summary>Do I get calls or texts with you?<span class="plus">+</span></summary><div class="ans">Not with this plan. Weekly calls, my number and form checks are <a href="https://redemptionfitness.github.io/shelf/inner-circle/" rel="noopener noreferrer" style="color:var(--gold)">the Inner Circle</a>.</div></details>
+    <details><summary>I'm in recovery. Is this for me?<span class="plus">+</span></summary><div class="ans">Yes, as long as it runs alongside your recovery, never instead of it. Keep your recovery first. In crisis? Call 988 or SAMHSA at 1-800-662-4357.</div></details>
+  </div>
+</div></section>
+</main>
+
+<footer>
+ <div class="wrap">
+   <div class="foot-grid">
+     <div class="brand">
+<span class="mark">RF</span><span class="bt">Redemption<small>Fitness</small></span>
+</div>
+     <div class="socials">
+       <a href="https://instagram.com/redemption_fit215" rel="noopener noreferrer">Instagram</a>
+       <a href="https://tiktok.com/@redemption_fit" rel="noopener noreferrer">TikTok</a>
+       <a href="https://www.facebook.com/profile.php?id=61590378495229" rel="noopener noreferrer">Facebook</a>
+       <a href="https://x.com/fit_redemption" rel="noopener noreferrer">X</a>
+       <a href="https://www.snapchat.com/add/redemption_fit1" rel="noopener noreferrer">Snapchat</a>
+     </div>
+     <a class="btn btn-gold btn-sm" href="https://buy.stripe.com/7sY28rePq2HQcoNgce1B600" rel="noopener noreferrer">Get My Plan — $49</a>
+   </div>
+   <p class="legal">© 2026 Redemption Fitness. $49, one time, no subscription. Your plan is emailed to the address you use at checkout within 24 hours of payment. This plan is for educational purposes and is not medical advice; consult a physician before starting any exercise program. It supports your recovery, it is not a substitute for treatment or professional support. In crisis? Call 988 or SAMHSA 1-800-662-4357.</p>
+ </div>
+</footer>
+
+<script>
+(function(){
+  try{
+    var root=document.documentElement, btn=document.getElementById('themeBtn');
+    var sysDark = !window.matchMedia || window.matchMedia('(prefers-color-scheme: dark)').matches;
+    setTheme(sysDark ? 'dark' : 'light');
+    function setTheme(t){ root.setAttribute('data-theme',t);
+      if(btn) btn.setAttribute('aria-pressed', t==='light' ? 'true':'false'); }
+    if(btn) btn.addEventListener('click',function(){
+      setTheme(root.getAttribute('data-theme')==='light' ? 'dark':'light'); });
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
